@@ -1,3 +1,4 @@
+
 # pyrefly: ignore[missing-import]
 from flask import Flask, jsonify, request
 
@@ -8,7 +9,10 @@ notes = []
 
 @app.route("/")
 def home():
-    return jsonify(message="DevOps Notes API is running")
+    return jsonify(
+        message="DevOps Notes API is running",
+        deployment="Automated using GitHub Actions"
+    )
 
 
 @app.route("/health")
