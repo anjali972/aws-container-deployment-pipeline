@@ -283,53 +283,48 @@ Never commit private keys, access tokens, or other credentials to the repository
 
 ## Project Screenshots
 
+All screenshots are available in the 
+[GitHub Screenshots Folder](screenshots/).
+
 ### 1. GitHub Repository
+[View Screenshot](screenshots/01-github-repository.png)
 
-Shows the project repository and its source code.
-
-![GitHub Repository](docs/screenshots/01-github-repository.png)
+![GitHub Repository](screenshots/01-github-repository.png)
 
 ### 2. Local Docker Container
+[View Screenshot](screenshots/02-local-docker-container.png)
 
-Demonstrates the Flask application running inside a local Docker container.
-
-![Local Docker Container](docs/screenshots/02-local-docker-container.png)
+![Local Docker Container](screenshots/02-local-docker-container.png)
 
 ### 3. API Health Check
+[View Screenshot](screenshots/03-api-health-check.png)
 
-Shows the successful response from the Flask health-check endpoint.
-
-![API Health Check](docs/screenshots/03-api-health-check.png)
+![API Health Check](screenshots/03-api-health-check.png)
 
 ### 4. Pytest Results
+[View Screenshot](screenshots/04-pytest-results.png)
 
-Demonstrates successful execution of automated application tests.
-
-![Pytest Results](docs/screenshots/04-pytest-results.png)
+![Pytest Results](screenshots/04-pytest-results.png)
 
 ### 5. Docker Hub Image
+[View Screenshot](screenshots/05-docker-hub-image.png)
 
-Shows the published Docker image in the Docker Hub repository.
+![Docker Hub Image](screenshots/05-docker-hub-image.png)
 
-![Docker Hub Image](docs/screenshots/05-docker-hub-image.png)
+### 6. GitHub Actions CI/CD Pipeline
+[View Screenshot](screenshots/06-github-actions-pipeline.png)
 
-### 6. GitHub Actions Pipeline
-
-Shows the successful execution of the test, build-and-push, and deployment jobs.
-
-![GitHub Actions Pipeline](docs/screenshots/06-github-actions-pipeline.png)
+![GitHub Actions Pipeline](screenshots/06-github-actions-pipeline.png)
 
 ### 7. AWS EC2 Instance
+[View Screenshot](screenshots/07-aws-ec2-instance.png)
 
-Shows the EC2 instance used to host the containerized application.
-
-![AWS EC2 Instance](docs/screenshots/07-aws-ec2-instance.png)
+![AWS EC2 Instance](screenshots/07-aws-ec2-instance.png)
 
 ### 8. Live Application
+[View Screenshot](screenshots/08-live-application.png)
 
-Demonstrates the deployed Flask application responding through the EC2 public endpoint.
-
-![Live Application](docs/screenshots/08-live-application.png)
+![Live Application](screenshots/08-live-application.png)
 
 ---
 
